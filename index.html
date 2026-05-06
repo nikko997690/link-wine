@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linked Past Due Winery | Estate Wines & Vineyard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="transition-overlay"></div>
+  
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Linked Past Due Winery">
+        <span class="logo-text">Linked Past Due</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="wines.html">Our Wines</a></li>
+        <li><a href="vineyard.html">The Vineyard</a></li>
+        <li><a href="cellar.html">The Cellar</a></li>
+        <li><a href="visit.html">Visit Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" style="background-image: url('images/hero.jpg')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">Est. 1987</div>
+        <h1>Crafting <span>Exceptional</span> Wines Since 1987</h1>
+        <p class="hero-subtitle">Experience the artistry of winemaking in every glass, from our estate vineyards to your table.</p>
+        <div class="btn-group">
+          <a href="wines.html" class="btn btn-primary">Explore Our Wines</a>
+          <a href="visit.html" class="btn btn-outline">Plan Your Visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section">
+      <div class="stats-grid reveal">
+        <div class="stat-item">
+          <div class="stat-number counter" data-target="37">0</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number counter" data-target="120">0</div>
+          <div class="stat-label">Acres of Vineyards</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number counter" data-target="15">0</div>
+          <div class="stat-label">Wine Varietals</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number counter" data-target="50">0</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Split -->
+    <section class="split-section reveal">
+      <div class="split-image">
+        <img src="images/wines.jpg" alt="Premium Wine Collection">
+      </div>
+      <div class="split-content">
+        <span class="section-label">Our Story</span>
+        <h2>A Legacy of <span style="color: var(--secondary)">Passion</span> & Dedication</h2>
+        <p>Founded in 1987, Linked Past Due Winery has been a family-owned estate dedicated to producing wines of exceptional character and quality. Our vineyards, nestled in the rolling hills of wine country, benefit from perfect soil composition and a microclimate ideal for cultivating premium grape varietals.</p>
+        <p>Every bottle tells a story of meticulous craftsmanship, from hand-harvested grapes to carefully controlled fermentation and aging in French oak barrels. We believe great wine is made in the vineyard, and our sustainable farming practices ensure the land remains fertile for generations to come.</p>
+        <a href="vineyard.html" class="btn btn-outline" style="margin-top: 1rem; display: inline-block;">Discover Our Process</a>
+      </div>
+    </section>
+
+    <!-- Featured Wines -->
+    <section class="section" style="background: rgba(26,15,20,0.4)">
+      <div class="section-header reveal">
+        <span class="section-label">Collection</span>
+        <h2 class="section-title">Featured Wines</h2>
+        <p class="section-desc">Each wine in our collection reflects the unique terroir of our estate and the artistry of our winemaking team.</p>
+      </div>
+      <div class="wine-grid reveal">
+        <div class="wine-card">
+          <div class="wine-image" style="background-image: url('images/cellar.jpg')">
+            <span class="wine-badge">Reserve</span>
+          </div>
+          <div class="wine-info">
+            <h3>Heritage Cabernet</h3>
+            <div class="wine-type">Red Wine</div>
+            <p>A bold expression of dark cherry, cassis, and aged oak with a silky tannin finish.</p>
+            <div class="wine-price">$68</div>
+          </div>
+        </div>
+        <div class="wine-card">
+          <div class="wine-image" style="background-image: url('images/hero.jpg')">
+            <span class="wine-badge">Estate</span>
+          </div>
+          <div class="wine-info">
+            <h3>Estate Chardonnay</h3>
+            <div class="wine-type">White Wine</div>
+            <p>Crisp and elegant with notes of green apple, vanilla, and a hint of minerality.</p>
+            <div class="wine-price">$52</div>
+          </div>
+        </div>
+        <div class="wine-card">
+          <div class="wine-image" style="background-image: url('images/wines.jpg')">
+            <span class="wine-badge">Limited</span>
+          </div>
+          <div class="wine-info">
+            <h3>Merlot Reserve 2020</h3>
+            <div class="wine-type">Red Wine</div>
+            <p>Velvety layers of plum, chocolate, and espresso with a lingering smooth finish.</p>
+            <div class="wine-price">$75</div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="wines.html" class="btn btn-primary">View Full Collection</a>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="section">
+      <div class="testimonial reveal" style="max-width: 800px; margin: 0 auto;">
+        <p>"Linked Past Due Winery produces some of the most elegant and complex wines I have ever tasted. Their attention to detail in every step of the winemaking process is evident in the glass. A true gem of American viticulture."</p>
+        <div class="testimonial-author">— James Morrison, Wine Spectator</div>
+      </div>
+    </section>
+
+    <!-- Visit CTA -->
+    <section class="section" style="text-align: center; background: linear-gradient(to bottom, transparent, rgba(26,15,20,0.6))">
+      <div class="reveal">
+        <span class="section-label">Experience</span>
+        <h2 class="section-title">Visit Our Estate</h2>
+        <p class="section-desc" style="margin-bottom: 2rem;">Tour our vineyards, explore the cellar, and enjoy a curated tasting experience guided by our sommeliers.</p>
+        <a href="visit.html" class="btn btn-primary">Book a Tasting</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Linked Past Due Winery">
+        <p>Crafting exceptional wines with passion and dedication since 1987. Every bottle tells a story of our land, our craft, and our commitment to excellence.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="wines.html">Our Wines</a></li>
+          <li><a href="vineyard.html">The Vineyard</a></li>
+          <li><a href="cellar.html">The Cellar</a></li>
+          <li><a href="visit.html">Visit Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="visit.html">Tastings</a></li>
+          <li><a href="visit.html">Events</a></li>
+          <li><a href="visit.html">Wine Club</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p> 2024 Linked Past Due Winery. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Twitter">TW</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
